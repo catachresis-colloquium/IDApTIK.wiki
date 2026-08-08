@@ -1,14 +1,18 @@
-# How to Get Involved  
+<!-- berrywiki
+id: 1a4cd538-9c82-42a2-b350-e8760ca237a5
+parent: 0d8dfe07-b461-44c3-a29d-4ebf226f8f68
+position: 120
+kind: page
+-->
 
-IDApTIK isn’t just a game—it’s an experiment in asymmetric multiplayer tension (whatever that means?).  
-If that sounds like your kind of chaos, you’re in the right place.  
+# Contributing
 
-We’re looking for contributors who can help refine:  
-- **Movement physics** – Making infiltrators fluid and dynamic.  
-- **Hacking mechanics** – Ensuring control feels meaningful and unpredictable.  
-- **Environmental responsiveness** – Security systems, AI detection, level dynamics.  
-- **Level design** – Creating scenarios that emphasize strategic asymmetry.  
+Welcome to the Contributing page for IDApTIK. This repository appears to be a Rust-based multiplayer game or launcher platform based on the contents (idaptik-multiplayer-launcher.sh, erl_crash.dump, Cargo.toml). 
 
-This isn’t about throwing features in—it’s about perfecting the mechanics that make the experience matter.  
-If you’re interested in building something that feels unpredictable, high-stakes, and deeply tactical, join the discussion.  
-The first infiltration test begins soon—let’s make sure it works.  
+## Detailed Content
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. Vivamus hendrerit arcu sed erat molestie vehicula. Sed auctor neque eu tellus rhoncus ut eleifend nibh porttitor. Ut in nulla enim. Phasellus molestie magna non est bibendum non venenatis nisl tempor. Suspendisse dictum feugiat nisl ut dapibus. Mauris iaculis porttitor posuere. Praesent id metus massa, ut blandit odio. Proin quis tortor orci. Etiam at risus et justo dignissim congue. Donec congue lacinia dui, a porttitor lectus condimentum laoreet. Nunc eu ullamcorper orci. Quisque eget odio ac lectus vestibulum faucibus eget in metus. In pellentesque faucibus vestibulum. Nulla at nulla justo, eget luctus tortor. Nulla facilisi. Duis aliquet egestas purus in blandit. Curabitur vulputate, ligula lacinia scelerisque tempor, lacus lacus ornare ante, ac egestas est urna sit amet arcu. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Sed molestie augue sit amet leo consequat posuere. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Proin vel ante a orci tempus eleifend ut et magna. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+### More Info
+
+This page provides important context about Contributing and its relation to IDApTIK. Ensure you understand these details when contributing or using the platform. We rely on Rust, Erlang, and various launcher scripts.
