@@ -6,7 +6,7 @@ kind: page
 
 # Home
 
-Welcome to the Home page for IDApTIK. This repository appears to be a Rust-based multiplayer game or launcher platform based on the contents (idaptik-multiplayer-launcher.sh, erl_crash.dump, Cargo.toml). 
+Welcome to the Home page for IDApTIK. This repository contains a multiplayer stealth game.
 
 ## Detailed Content
 
@@ -14,4 +14,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam in dui mauris. V
 
 ### More Info
 
-This page provides important context about Home and its relation to IDApTIK. Ensure you understand these details when contributing or using the platform. We rely on Rust, Erlang, and various launcher scripts.
+This page provides important context about Home and its relation to IDApTIK. Ensure you understand these details when contributing or using the platform. We rely on Rust/Crusoe for the game core, and Erlang/Phoenix for the multiplayer functionality.
