@@ -4,8 +4,6 @@ position: 10
 kind: page
 -->
 
-# Home
-
 Welcome to the Home page for IDApTIK. This repository contains a multiplayer stealth game.
 
 ## Detailed Content
